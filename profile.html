@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Profile | GlobalTrotters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>👤 Profile & Settings</h2>
+  <div>
+    <button onclick="location.href='dashboard.html'">Dashboard</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+</div>
+
+<div class="profile-container">
+
+  <!-- PROFILE CARD -->
+  <div class="profile-card">
+
+    <h2>Your Profile</h2>
+
+    <label>Name</label>
+    <input id="profileName" placeholder="Your name">
+
+    <label>Email</label>
+    <input id="profileEmail" type="email">
+
+    <label>Profile Photo URL</label>
+    <input id="profilePhoto" placeholder="https://example.com/photo.jpg">
+
+    <label>Language Preference</label>
+    <select id="language">
+      <option value="English">English</option>
+      <option value="Hindi">Hindi</option>
+      <option value="French">French</option>
+    </select>
+
+    <button onclick="updateProfile()">💾 Save Changes</button>
+
+  </div>
+
+  <!-- SAVED DESTINATIONS -->
+  <div class="profile-card">
+    <h2>📍 Saved Destinations</h2>
+    <ul id="savedDestinations"></ul>
+  </div>
+
+  <!-- DANGER ZONE -->
+  <div class="profile-card danger-zone">
+    <h2>⚠️ Danger Zone</h2>
+    <button class="danger" onclick="deleteAccount()">Delete Account</button>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+<script>
+loadProfile();
+</script>
+
+</body>
+</html>

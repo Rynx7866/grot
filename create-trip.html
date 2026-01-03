@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Trip | GlobalTrotters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>🧭 GlobalTrotters</h2>
+  <div>
+    <button onclick="location.href='dashboard.html'">Dashboard</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+</div>
+
+<!-- CREATE TRIP CONTAINER -->
+<div class="create-trip-container">
+
+  <h2>✈️ Create a New Trip</h2>
+  <p class="subtitle">Start planning your next adventure</p>
+
+  <!-- TRIP FORM -->
+  <div class="trip-form">
+
+    <label>Trip Name</label>
+    <input id="tripName" type="text" placeholder="e.g. Europe Summer Vacation">
+
+    <div class="date-row">
+      <div>
+        <label>Start Date</label>
+        <input id="startDate" type="date">
+      </div>
+      <div>
+        <label>End Date</label>
+        <input id="endDate" type="date">
+      </div>
+    </div>
+
+    <label>Trip Description</label>
+    <textarea id="tripDesc" placeholder="Describe your trip, goals, or expectations..."></textarea>
+
+    <!-- COVER PHOTO -->
+    <label>Cover Photo (Optional)</label>
+    <input id="coverPhoto" type="file" accept="image/*">
+
+    <!-- ACTIONS -->
+    <div class="form-actions">
+      <button onclick="saveTrip()">💾 Save Trip</button>
+      <button class="secondary" onclick="location.href='dashboard.html'">Cancel</button>
+    </div>
+
+    <p id="tripMsg" class="error"></p>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

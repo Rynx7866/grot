@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Activity Search | GlobalTrotters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>🎯 Activity Search</h2>
+  <div>
+    <button onclick="location.href='itinerary-builder.html'">Back to Itinerary</button>
+    <button onclick="location.href='my-trips.html'">My Trips</button>
+  </div>
+</div>
+
+<!-- SEARCH CONTAINER -->
+<div class="activity-search-container">
+
+  <h2>Discover Activities</h2>
+  <p class="subtitle">Enhance your trip with unforgettable experiences</p>
+
+  <!-- FILTERS -->
+  <div class="filter-bar">
+    <select id="typeFilter" onchange="filterActivities()">
+      <option value="all">All Types</option>
+      <option value="Sightseeing">Sightseeing</option>
+      <option value="Food">Food & Culture</option>
+      <option value="Adventure">Adventure</option>
+    </select>
+
+    <select id="costFilter" onchange="filterActivities()">
+      <option value="all">All Costs</option>
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+    </select>
+
+    <select id="durationFilter" onchange="filterActivities()">
+      <option value="all">All Durations</option>
+      <option value="1-2">1–2 hrs</option>
+      <option value="3-4">3–4 hrs</option>
+      <option value="5+">5+ hrs</option>
+    </select>
+  </div>
+
+  <!-- ACTIVITY RESULTS -->
+  <div id="activityResults" class="activity-grid"></div>
+
+</div>
+
+<script src="app.js"></script>
+<script>
+loadActivitySearch();
+</script>
+
+</body>
+</html>
+

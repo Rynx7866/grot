@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trip Calendar | GlobalTrotters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>🗓️ Trip Calendar</h2>
+  <div>
+    <button onclick="location.href='itinerary-view.html'">View Itinerary</button>
+    <button onclick="location.href='my-trips.html'">Back to Trips</button>
+  </div>
+</div>
+
+<!-- CALENDAR CONTAINER -->
+<div class="calendar-container">
+  <h2>Your Trip Timeline</h2>
+  <p class="subtitle">Click a day to expand · Drag activities to reorder</p>
+
+  <div id="calendarTimeline"></div>
+</div>
+
+<script src="app.js"></script>
+<script>
+loadCalendar();
+</script>
+
+</body>
+</html>

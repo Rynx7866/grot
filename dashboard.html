@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | GlobalTrotters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>🧭 GlobalTrotters</h2>
+  <div class="top-actions">
+    <button class="btn-primary" onclick="location.href='create-trip.html'">
+        ✈️ Plan New Trip
+    </button>
+
+    <button class="btn-outline" onclick="logout()">
+        🚪 Logout
+    </button>
+ </div>
+ </div>
+
+
+<!-- DASHBOARD CONTENT -->
+<div class="dashboard-container">
+
+  <!-- WELCOME -->
+  <section class="welcome-box">
+    <h2>Welcome back, Traveller ✈️</h2>
+    <p>Your next adventure starts here.</p>
+  </section>
+
+  <!-- QUICK ACTIONS -->
+  <section class="quick-actions">
+    <button onclick="location.href='my-trips.html'">🧳 My Trips</button>
+    <button onclick="location.href='create-trip.html'">🗺️ Plan New Trip</button>
+    <button onclick="location.href='profile.html'">👤 Profile</button>
+  </section>
+
+  <!-- MAIN GRID -->
+  <section class="dashboard-grid">
+
+    <!-- RECENT TRIPS -->
+    <div class="dashboard-card">
+      <h3>📍 Recent Trips</h3>
+      <div id="recentTrips">
+        <p class="muted">Loading trips...</p>
+      </div>
+      <p class="link" onclick="location.href='my-trips.html'">View all trips →</p>
+    </div>
+
+    <!-- RECOMMENDED DESTINATIONS -->
+    <div class="dashboard-card">
+      <h3>🌍 Recommended Destinations</h3>
+      <ul class="destinations">
+        <li>🇫🇷 Paris – Culture & Romance</li>
+        <li>🇮🇹 Rome – History & Food</li>
+        <li>🇯🇵 Tokyo – Technology & Tradition</li>
+        <li>🇮🇩 Bali – Beaches & Nature</li>
+      </ul>
+    </div>
+
+    <!-- BUDGET HIGHLIGHTS -->
+    <div class="dashboard-card">
+      <h3>💰 Budget Highlights</h3>
+      <p><strong>Average Trip Cost:</strong> ₹45,000</p>
+      <p><strong>Average Per Day:</strong> ₹3,500</p>
+      <p class="budget-alert">⚠️ Stay within your budget!</p>
+      <button onclick="location.href='budget.html'">View Budget</button>
+    </div>
+
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+<script>
+loadDashboard();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Itinerary View | GlobalTrotters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>📅 Trip Itinerary</h2>
+  <div>
+    <button onclick="toggleItineraryView()">Toggle View</button>
+    <button onclick="location.href='itinerary-builder.html'">Edit Trip</button>
+    <button onclick="location.href='my-trips.html'">Back to Trips</button>
+  </div>
+</div>
+
+<!-- ITINERARY VIEW -->
+<div class="itinerary-container">
+
+  <div class="view-indicator">
+    <span id="viewModeText">Timeline View</span>
+  </div>
+
+  <div id="itineraryView"></div>
+
+</div>
+
+<script src="app.js"></script>
+<script>
+loadItineraryView();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GlobalTrotters – Travel Planning Platform</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>🧭 GlobalTrotters</h1>
+  <nav>
+    <button onclick="show('login')">Login</button>
+    <button onclick="show('dashboard')">Dashboard</button>
+    <button onclick="show('profile')">Profile</button>
+    <button onclick="logout()">Logout</button>
+  </nav>
+</header>
+
+<!-- 1 LOGIN -->
+<section id="login" class="page">
+  <h2>Login</h2>
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+  <p id="loginMsg"></p>
+  <p class="link" onclick="show('signup')">New user? Signup</p>
+</section>
+
+<!-- 2 SIGNUP -->
+<section id="signup" class="page hidden">
+  <h2>Create Account</h2>
+  <input id="signupEmail" placeholder="Email">
+  <input id="signupPassword" type="password" placeholder="Password">
+  <button onclick="signup()">Signup</button>
+  <p id="signupMsg"></p>
+</section>
+
+<!-- 3 DASHBOARD -->
+<section id="dashboard" class="page hidden">
+  <h2>Dashboard</h2>
+  <p>Welcome back, Traveller ✈️</p>
+  <div class="cards">
+    <div class="card">🌍 Popular Cities: Paris, Bali, Rome</div>
+    <div class="card">💰 Avg Budget: ₹3,500/day</div>
+  </div>
+  <button onclick="show('createTrip')">Plan New Trip</button>
+  <button onclick="loadTrips()">My Trips</button>
+</section>
+
+<!-- 4 CREATE TRIP -->
+<section id="createTrip" class="page hidden">
+  <h2>Create Trip</h2>
+  <input id="tripName" placeholder="Trip Name">
+  <input type="date" id="startDate">
+  <input type="date" id="endDate">
+  <textarea id="tripDesc" placeholder="Description"></textarea>
+  <button onclick="createTrip()">Save Trip</button>
+</section>
+
+<!-- 5 MY TRIPS -->
+<section id="trips" class="page hidden">
+  <h2>My Trips</h2>
+  <div id="tripList" class="cards"></div>
+</section>
+
+<!-- 6 ITINERARY BUILDER -->
+<section id="builder" class="page hidden">
+  <h2>Itinerary Builder</h2>
+  <input id="cityName" placeholder="City">
+  <button onclick="addStop()">Add City</button>
+  <div id="stopList"></div>
+</section>
+
+<!-- 7 ITINERARY VIEW -->
+<section id="itinerary" class="page hidden">
+  <h2>Itinerary View</h2>
+  <div id="activityList"></div>
+</section>
+
+<!-- 8 CITY SEARCH -->
+<section id="citySearch" class="page hidden">
+  <h2>City Search</h2>
+  <p>Search cities by region, cost & popularity</p>
+  <p>🌍 Tokyo | 🇫🇷 Paris | 🇮🇹 Rome | 🇮🇩 Bali</p>
+</section>
+
+<!-- 9 ACTIVITY SEARCH -->
+<section id="activitySearch" class="page hidden">
+  <h2>Activity Search</h2>
+  <input id="activityName" placeholder="Activity">
+  <input id="activityCost" placeholder="Cost">
+  <button onclick="addActivity()">Add Activity</button>
+</section>
+
+<!-- 10 BUDGET -->
+<section id="budget" class="page hidden">
+  <h2>Trip Budget</h2>
+  <h1 id="budgetTotal">₹0</h1>
+</section>
+
+<!-- 11 CALENDAR -->
+<section id="calendar" class="page hidden">
+  <h2>Trip Timeline</h2>
+  <div id="timeline"></div>
+</section>
+
+<!-- 12 PUBLIC -->
+<section id="public" class="page hidden">
+  <h2>Public Itinerary</h2>
+  <div id="publicView"></div>
+  <button onclick="copyTrip()">Copy Trip</button>
+</section>
+
+<!-- 13 PROFILE -->
+<section id="profile" class="page hidden">
+  <h2>User Profile</h2>
+  <input placeholder="Name">
+  <input placeholder="Email">
+  <select>
+    <option>English</option>
+    <option>French</option>
+  </select>
+  <button>Save</button>
+</section>
+
+<!-- 14 ADMIN -->
+<section id="admin" class="page hidden">
+  <h2>Admin Dashboard</h2>
+  <div class="cards">
+    <div class="card">👥 Users: 120</div>
+    <div class="card">🧳 Trips: 350</div>
+    <div class="card">📍 Top City: Paris</div>
+    <div class="card">📊 Engagement: 78%</div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

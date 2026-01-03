@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shared Itinerary | GlobalTrotters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>🌍 Shared Itinerary</h2>
+  <div>
+    <button onclick="copyTrip()">📋 Copy Trip</button>
+    <button onclick="shareTrip()">🔗 Share</button>
+  </div>
+</div>
+
+<!-- PUBLIC ITINERARY -->
+<div class="public-container">
+
+  <!-- SUMMARY -->
+  <div class="public-summary">
+    <h2 id="publicTripName">Trip Name</h2>
+    <p id="publicTripDates"></p>
+    <p class="subtitle">A travel plan shared via GlobalTrotters</p>
+  </div>
+
+  <!-- ITINERARY -->
+  <div id="publicItinerary"></div>
+
+</div>
+
+<script src="app.js"></script>
+<script>
+loadPublicItinerary();
+</script>
+
+</body>
+</html>

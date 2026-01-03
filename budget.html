@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trip Budget | GlobalTrotters</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>💰 Trip Budget</h2>
+  <div>
+    <button onclick="location.href='itinerary-view.html'">View Itinerary</button>
+    <button onclick="location.href='my-trips.html'">Back to Trips</button>
+  </div>
+</div>
+
+<div class="budget-container">
+
+  <!-- SUMMARY -->
+  <div class="budget-summary">
+    <h2>Total Estimated Cost</h2>
+    <h1 id="totalCost">₹0</h1>
+    <p>Average per day: <strong id="avgCost">₹0</strong></p>
+    <p id="budgetAlert" class="budget-alert"></p>
+  </div>
+
+  <!-- CHARTS -->
+  <div class="budget-charts">
+    <div class="chart-card">
+      <h3>Cost Breakdown</h3>
+      <canvas id="pieChart"></canvas>
+    </div>
+
+    <div class="chart-card">
+      <h3>Daily Cost Trend</h3>
+      <canvas id="barChart"></canvas>
+    </div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+<script>
+loadBudget();
+</script>
+
+</body>
+</html>

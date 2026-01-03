@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Trip | GlobalTrotters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>✏️ Edit Trip</h2>
+
+  <div class="top-actions">
+    <button class="btn-outline" onclick="location.href='my-trips.html'">⬅ Back</button>
+    <button class="btn-outline" onclick="logout()">🚪 Logout</button>
+  </div>
+</div>
+
+<!-- MAIN FORM -->
+<div class="edit-container">
+  <div class="edit-card">
+    <h2 class="section-title">Update Your Travel Plan</h2>
+
+    <label>Trip Name</label>
+    <input id="name" placeholder="Trip Name">
+
+    <div class="date-row">
+      <div>
+        <label>Start Date</label>
+        <input type="date" id="start">
+      </div>
+
+      <div>
+        <label>End Date</label>
+        <input type="date" id="end">
+      </div>
+    </div>
+
+    <label>Description</label>
+    <textarea id="description" placeholder="Describe your trip..."></textarea>
+
+    <button class="btn-primary full-width" onclick="updateTrip()">
+      💾 Update Trip
+    </button>
+  </div>
+</div>
+
+<!-- JS -->
+<script src="app.js"></script>
+<script>
+  const tripId = localStorage.getItem("edit_trip_id");
+
+  if (!tripId) {
+    alert("No trip selected");
+    window.location.href = "my-trips.html";
+  }
+
+  fetch(`${API}/trip/${tripId}`)
+    .then(res => res.json())
+    .then(trip => {
+      document.getElementById("name").value = trip.name;
+      document.getElementById("start").value = trip.start;
+      document.getElementById("end").value = trip.end;
+    });
+</script>
+
+</body>
+</html>
+

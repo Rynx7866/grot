@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Itinerary Builder | GlobalTrotters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>🗺️ Itinerary Builder</h2>
+
+  <div class="top-actions">
+    <button class="btn-outline" onclick="location.href='my-trips.html'">⬅ My Trips</button>
+    <button class="btn-outline" onclick="logout()">🚪 Logout</button>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="itinerary-container">
+
+  <!-- ADD STOP CARD -->
+  <div class="itinerary-card">
+    <h3 class="section-title">Add a Stop</h3>
+
+    <label>City</label>
+    <input id="cityName" placeholder="Enter city name">
+
+    <div class="date-row">
+      <div>
+        <label>Start Date</label>
+        <input type="date" id="cityStart">
+      </div>
+
+      <div>
+        <label>End Date</label>
+        <input type="date" id="cityEnd">
+      </div>
+    </div>
+
+    <button class="btn-primary full-width" onclick="addStop()">
+      ➕ Add Stop
+    </button>
+  </div>
+
+  <!-- STOPS LIST -->
+  <div class="itinerary-card">
+    <h3 class="section-title">Trip Stops</h3>
+
+    <div id="stopList" class="stop-list">
+      <p class="muted">No stops added yet</p>
+    </div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+<script>
+  loadStops();
+</script>
+
+</body>
+</html>
+
+
